@@ -1,1 +1,2 @@
-
+instal localhost
+new tablad
