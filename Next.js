@@ -1,2 +1,2 @@
-instal localhost
-new tablad
+npm install
+npm run dev
