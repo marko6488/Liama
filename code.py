@@ -6,13 +6,13 @@ num1 = input("enter num 1")
 num2 = input("enter num 2")
 operator = input("enter operator (+, -) (/ is voor delen en * is voor maal)")
 
-if operator = "+" :
+if operator == "+" :
   Out = num1 + num2
   print(Out)
-elif operator = "-" :
+elif operator == "-" :
   Out = num1 - num2
   print(Out)
-elif operator = "/" :
+elif operator == "/" :
   Out = num1 / num2
   print(Out)
 else :
