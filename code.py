@@ -2,8 +2,8 @@ print("--------------------")
 print("")
 print("Welkom in PCalc")
 
-num1 = input("enter num 1")
-num2 = input("enter num 2")
+num1 = int(input("enter num 1"))
+num2 = int(input("enter num 2"))
 operator = input("enter operator (+, -) (/ is voor delen en * is voor maal)")
 
 if operator == "+" :
@@ -21,4 +21,5 @@ else :
 
 print("--------------------")
 print("")
+print("ver 1.2")
 print("Made by Marko/marko6488")
