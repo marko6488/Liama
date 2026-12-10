@@ -3,5 +3,5 @@ Liama productive
 
 Made PCalc 1.2
 
-Made PNotes 1.0
-(You can get PCalc and PNotes here: https://github.com/marko6488/Liama/releases/tag/PCalc_And_PNotes)
+Made PNotes 1.1
+(You can get PCalc and PNotes here: https://github.com/marko6488/Liama/releases/tag/Pcalc1.2_And_PNotes1.1)
