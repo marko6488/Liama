@@ -21,5 +21,6 @@ else :
 
 print("--------------------")
 print("")
-print("ver 1.2")
+print("ver 1.3")
 print("Made by Marko/marko6488")
+input("\nPress enter to close")
