@@ -8,7 +8,7 @@ if n == "3232":
     print("Do you want to exit?")
     exit_choice = input("Yes or no?")
     if exit_choice == "Yes":
-        print("You can close it")
+        print("Press enter to exit")
     else:
         print("Nothing")
 
